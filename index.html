@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoGrow AI v2 - Analisis Tanah Laboratorium</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i> GeoGrow AI v2
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Beranda</a></li>
+                <li><a href="#features" class="nav-link">Fitur</a></li>
+                <li><a href="#analyzer" class="nav-link">Analisis</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>🌱 GeoGrow AI v2</h1>
+            <p class="hero-subtitle">Solusi Cerdas untuk Reklamasi Lahan Tambang</p>
+            <p class="hero-description">
+                Analisis tanah berbasis laboratorium dengan AI untuk menentukan kesuburan tanah, 
+                mendeteksi faktor pembatas, dan merekomendasikan tanaman reklamasi optimal
+            </p>
+            <a href="#analyzer" class="cta-button">Mulai Analisis</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Fitur Unggulan</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Skor Kesuburan Tanah</h3>
+                    <p>Penilaian komprehensif 0-100 berdasarkan 9 parameter analisis laboratorium</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚠️</div>
+                    <h3>Deteksi Faktor Pembatas</h3>
+                    <p>Identifikasi hambatan pertumbuhan tanaman secara otomatis</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Rekomendasi Tanaman</h3>
+                    <p>Daftar tanaman reklamasi terbaik sesuai kondisi tanah</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Saran Perbaikan</h3>
+                    <p>Strategi ameliorasi tanah untuk meningkatkan kesuburan</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🗺️</div>
+                    <h3>Klasifikasi Tambang</h3>
+                    <p>Dukungan berbagai tipe lokasi pertambangan</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Visualisasi Data</h3>
+                    <p>Grafik interaktif untuk memahami kondisi tanah</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parameters Section -->
+    <section class="parameters-section">
+        <div class="container">
+            <h2>Parameter Analisis Laboratorium</h2>
+            <div class="parameters-grid">
+                <div class="param-item">
+                    <h4>pH H₂O</h4>
+                    <p>Tingkat keasaman tanah</p>
+                    <span class="range">4.0 - 8.5</span>
+                </div>
+                <div class="param-item">
+                    <h4>N-Total (%)</h4>
+                    <p>Kandungan nitrogen</p>
+                    <span class="range">0 - 1%</span>
+                </div>
+                <div class="param-item">
+                    <h4>P-Tersedia (ppm)</h4>
+                    <p>Fosfor yang dapat diserap</p>
+                    <span class="range">0 - 100</span>
+                </div>
+                <div class="param-item">
+                    <h4>K-Tersedia (mg/100g)</h4>
+                    <p>Kalium yang dapat diserap</p>
+                    <span class="range">0 - 100</span>
+                </div>
+                <div class="param-item">
+                    <h4>C-Organik (%)</h4>
+                    <p>Karbon organik tanah</p>
+                    <span class="range">0 - 10%</span>
+                </div>
+                <div class="param-item">
+                    <h4>KTK (cmol(+)/kg)</h4>
+                    <p>Kapasitas tukar kation</p>
+                    <span class="range">0 - 50</span>
+                </div>
+                <div class="param-item">
+                    <h4>Ca (cmol(+)/kg)</h4>
+                    <p>Kalsium dapat tukar</p>
+                    <span class="range">0 - 30</span>
+                </div>
+                <div class="param-item">
+                    <h4>Mg (cmol(+)/kg)</h4>
+                    <p>Magnesium dapat tukar</p>
+                    <span class="range">0 - 20</span>
+                </div>
+                <div class="param-item">
+                    <h4>Jenis Tambang</h4>
+                    <p>Klasifikasi lokasi pertambangan</p>
+                    <span class="range">Batu bara, Mineral, dll</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analyzer Section -->
+    <section id="analyzer" class="analyzer-section">
+        <div class="container">
+            <h2>Analyzer Tanah</h2>
+            <div class="analyzer-wrapper">
+                <div class="analyzer-form">
+                    <h3>📋 Masukkan Data Analisis Tanah</h3>
+                    
+                    <form id="analyzerForm">
+                        <!-- Input Fields -->
+                        <div class="form-group">
+                            <label for="mineType">Jenis Tambang *</label>
+                            <select id="mineType" required>
+                                <option value="">Pilih jenis tambang</option>
+                                <option value="batu_bara">Batu Bara</option>
+                                <option value="emas">Emas</option>
+                                <option value="batu_gamping">Batu Gamping</option>
+                                <option value="pasir_silika">Pasir Silika</option>
+                                <option value="batu_mulia">Batu Mulia</option>
+                                <option value="lainnya">Lainnya</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="pH">pH H₂O *</label>
+                                <input type="number" id="pH" min="3" max="9" step="0.1" placeholder="6.5" required>
+                                <small>Rentang: 3 - 9</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="NTotal">N-Total (%) *</label>
+                                <input type="number" id="NTotal" min="0" max="1" step="0.01" placeholder="0.15" required>
+                                <small>Rentang: 0 - 1%</small>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="PAvail">P-Tersedia (ppm) *</label>
+                                <input type="number" id="PAvail" min="0" max="200" step="0.1" placeholder="15" required>
+                                <small>Rentang: 0 - 200 ppm</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="KAvail">K-Tersedia (mg/100g) *</label>
+                                <input type="number" id="KAvail" min="0" max="150" step="0.1" placeholder="20" required>
+                                <small>Rentang: 0 - 150 mg/100g</small>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="COrgan">C-Organik (%) *</label>
+                                <input type="number" id="COrgan" min="0" max="15" step="0.1" placeholder="2.5" required>
+                                <small>Rentang: 0 - 15%</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="KTK">KTK (cmol(+)/kg) *</label>
+                                <input type="number" id="KTK" min="0" max="60" step="0.1" placeholder="20" required>
+                                <small>Rentang: 0 - 60 cmol(+)/kg</small>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="Ca">Ca (cmol(+)/kg) *</label>
+                                <input type="number" id="Ca" min="0" max="40" step="0.1" placeholder="8" required>
+                                <small>Rentang: 0 - 40 cmol(+)/kg</small>
+                            </div>
+                            <div class="form-group">
+                                <label for="Mg">Mg (cmol(+)/kg) *</label>
+                                <input type="number" id="Mg" min="0" max="30" step="0.1" placeholder="3" required>
+                                <small>Rentang: 0 - 30 cmol(+)/kg</small>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-analyze">
+                            <i class="fas fa-flask-vial"></i> Lakukan Analisis
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Results Section -->
+                <div class="analyzer-results" id="resultsContainer" style="display: none;">
+                    <div class="results-header">
+                        <h3>📊 Hasil Analisis</h3>
+                        <button class="btn-reset" onclick="resetAnalyzer()">
+                            <i class="fas fa-redo"></i> Analisis Ulang
+                        </button>
+                    </div>
+
+                    <!-- Fertility Score -->
+                    <div class="result-card fertility-card">
+                        <h4>Skor Kesuburan Tanah</h4>
+                        <div class="score-display">
+                            <svg class="score-gauge" viewBox="0 0 200 200">
+                                <circle cx="100" cy="100" r="90" fill="none" stroke="#e0e0e0" stroke-width="20"></circle>
+                                <circle id="scoreCircle" cx="100" cy="100" r="90" fill="none" stroke="#4caf50" stroke-width="20" stroke-dasharray="565"></circle>
+                            </svg>
+                            <div class="score-value" id="scoreValue">0</div>
+                        </div>
+                        <p class="score-interpretation" id="scoreInterpretation"></p>
+                    </div>
+
+                    <!-- Limiting Factors -->
+                    <div class="result-card">
+                        <h4>⚠️ Faktor Pembatas</h4>
+                        <div id="limitingFactors" class="factors-list"></div>
+                    </div>
+
+                    <!-- Recommended Plants -->
+                    <div class="result-card">
+                        <h4>🌿 Tanaman Reklamasi yang Direkomendasikan</h4>
+                        <div id="recommendedPlants" class="plants-list"></div>
+                    </div>
+
+                    <!-- Improvement Suggestions -->
+                    <div class="result-card">
+                        <h4>🔧 Saran Perbaikan Tanah</h4>
+                        <div id="improvementSuggestions" class="suggestions-list"></div>
+                    </div>
+
+                    <!-- Parameter Summary -->
+                    <div class="result-card">
+                        <h4>📈 Ringkasan Parameter</h4>
+                        <div class="params-summary" id="paramsSummary"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>Tentang GeoGrow AI v2</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        GeoGrow AI v2 adalah sistem cerdas untuk analisis tanah laboratorium yang dirancang khusus 
+                        untuk mendukung reklamasi lahan pertambangan di Indonesia. Sistem ini mengintegrasikan 
+                        parameter-parameter standar analisis kimia tanah dari laboratorium pertanian.
+                    </p>
+                    <p>
+                        Teknologi AI decision logic kami memproses 9 parameter analisis laboratorium untuk memberikan:
+                    </p>
+                    <ul>
+                        <li>Skor kesuburan tanah yang akurat (0-100)</li>
+                        <li>Identifikasi faktor pembatas pertumbuhan tanaman</li>
+                        <li>Rekomendasi tanaman reklamasi yang sesuai</li>
+                        <li>Strategi perbaikan tanah yang terukur</li>
+                    </ul>
+                    <p>
+                        <strong>Referensi:</strong> Parameter mengikuti standar analisis dari BRMP Aneka Kacang 
+                        dan Kementerian Pertanian RI.
+                    </p>
+                </div>
+                <div class="about-roadmap">
+                    <h3>Roadmap Pengembangan</h3>
+                    <div class="roadmap-item">
+                        <span class="roadmap-version">v2</span>
+                        <div class="roadmap-content">
+                            <h4>Decision Logic AI</h4>
+                            <p>✅ Parameter laboratorium, skor kesuburan, rekomendasi</p>
+                        </div>
+                    </div>
+                    <div class="roadmap-item">
+                        <span class="roadmap-version">v3</span>
+                        <div class="roadmap-content">
+                            <h4>Machine Learning Models</h4>
+                            <p>Dataset training, prediksi keberhasilan tanaman</p>
+                        </div>
+                    </div>
+                    <div class="roadmap-item">
+                        <span class="roadmap-version">v4</span>
+                        <div class="roadmap-content">
+                            <h4>GIS Integration</h4>
+                            <p>Peta lokasi tambang, analisis geospasial</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 GeoGrow AI v2 - Solusi Reklamasi Lahan Tambang</p>
+            <p>Dikembangkan oleh: <strong>Zaidan Ulaslam</strong> | <a href="https://github.com/zaidanulaslam-code/tambang" target="_blank">GitHub Repository</a></p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
